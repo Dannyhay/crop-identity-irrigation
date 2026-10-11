@@ -4,7 +4,7 @@ Code, derived data and results for
 
 > Hagan, D.F.T. and Miralles, D.G. (2026). *Crop identity sets the surface and boundary-layer response to irrigation.* Manuscript submitted to *Agricultural and Forest Meteorology*.
 
-Archived release: **DOI [to be added]** · Code licence: MIT · Derived data and results: CC BY 4.0
+Repository: https://github.com/Dannyhay/crop-identity-irrigation · A versioned archive with a DOI will be created when the article is accepted · Code licence: MIT · Derived data and results: CC BY 4.0
 
 The study uses 24 years (2001–2024) of eddy-covariance records at the three Mead, Nebraska AmeriFlux sites (US-Ne1, US-Ne2, US-Ne3), where a maize–soybean rotation switches the crop between years while irrigated and rainfed management stay fixed. It estimates the crop × irrigation interaction in surface energy partitioning, tests explanations for it (aerodynamic coupling, demand response, water relief, measured and satellite-derived leaf area), resolves it by heat and dryness, and imposes the measured fluxes on the CLASS mixed-layer model under shared morning soundings.
 
