@@ -1,0 +1,12 @@
+# downloaded inputs and regenerated large intermediates
+data/raw/
+data/intermediate/US-Ne*.pkl
+data/intermediate/inputs/
+data/intermediate/igra_soundings.pkl
+data/intermediate/*.log
+vendor/
+output/figures/
+output/tables/
+__pycache__/
+*.pyc
+.DS_Store

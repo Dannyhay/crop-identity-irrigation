@@ -1,0 +1,30 @@
+{
+ "GPP_NT_VUT_REF": {
+  "n_train": 46,
+  "loo_correct": 46,
+  "n_heldout": 15,
+  "heldout_correct": 14,
+  "heldout_misses": [
+   "US-Ne1 2019 (documented maize, classified soy, score -8.1)"
+  ],
+  "disagreements_2017_2024": [
+   "US-Ne1 2019 (documented maize, classified soy, score -8.1)",
+   "US-Ne3 2018 (rule soy, classified maize, score +1.7)"
+  ],
+  "margin": 3.9966464650491176
+ },
+ "GPP_DT_VUT_REF": {
+  "n_train": 46,
+  "loo_correct": 46,
+  "n_heldout": 15,
+  "heldout_correct": 14,
+  "heldout_misses": [
+   "US-Ne1 2019 (documented maize, classified soy, score -6.3)"
+  ],
+  "disagreements_2017_2024": [
+   "US-Ne1 2019 (documented maize, classified soy, score -6.3)",
+   "US-Ne3 2018 (rule soy, classified maize, score +2.3)"
+  ],
+  "margin": 4.566859362174924
+ }
+}

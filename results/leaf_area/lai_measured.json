@@ -1,0 +1,236 @@
+{
+ "ja": [
+  {
+   "site": "US-Ne1",
+   "Year": 2001,
+   "crop": "maize",
+   "LAIg_JA": NaN,
+   "LAIg_max": 6.066,
+   "LAI_tot_max": 6.301
+  },
+  {
+   "site": "US-Ne1",
+   "Year": 2002,
+   "crop": "maize",
+   "LAIg_JA": 5.143804838709678,
+   "LAIg_max": 5.962,
+   "LAI_tot_max": 6.058
+  },
+  {
+   "site": "US-Ne1",
+   "Year": 2003,
+   "crop": "maize",
+   "LAIg_JA": 4.795432258064516,
+   "LAIg_max": 5.5,
+   "LAI_tot_max": 5.545
+  },
+  {
+   "site": "US-Ne1",
+   "Year": 2004,
+   "crop": "maize",
+   "LAIg_JA": 4.552120967741936,
+   "LAIg_max": 5.164,
+   "LAI_tot_max": 5.254
+  },
+  {
+   "site": "US-Ne1",
+   "Year": 2005,
+   "crop": "maize",
+   "LAIg_JA": 4.451405241935484,
+   "LAIg_max": 5.163,
+   "LAI_tot_max": 5.248
+  },
+  {
+   "site": "US-Ne1",
+   "Year": 2006,
+   "crop": "maize",
+   "LAIg_JA": 4.426231182795699,
+   "LAIg_max": 5.23,
+   "LAI_tot_max": 5.274
+  },
+  {
+   "site": "US-Ne1",
+   "Year": 2007,
+   "crop": "maize",
+   "LAIg_JA": 5.323297619047619,
+   "LAIg_max": 6.236,
+   "LAI_tot_max": 6.44
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2001,
+   "crop": "maize",
+   "LAIg_JA": NaN,
+   "LAIg_max": 6.074,
+   "LAI_tot_max": 6.36
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2002,
+   "crop": "soy",
+   "LAIg_JA": 3.7971951612903228,
+   "LAIg_max": 5.45,
+   "LAI_tot_max": 5.613
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2003,
+   "crop": "maize",
+   "LAIg_JA": 5.09774193548387,
+   "LAIg_max": 5.519,
+   "LAI_tot_max": 5.549
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2004,
+   "crop": "soy",
+   "LAIg_JA": 2.487750000000001,
+   "LAIg_max": 4.316,
+   "LAI_tot_max": 4.367
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2005,
+   "crop": "maize",
+   "LAIg_JA": 4.49254435483871,
+   "LAIg_max": 4.836,
+   "LAI_tot_max": 4.864
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2006,
+   "crop": "soy",
+   "LAIg_JA": 3.4809731182795707,
+   "LAIg_max": 5.011,
+   "LAI_tot_max": 5.053
+  },
+  {
+   "site": "US-Ne2",
+   "Year": 2007,
+   "crop": "maize",
+   "LAIg_JA": 5.000620583717358,
+   "LAIg_max": 5.596,
+   "LAI_tot_max": 5.805
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2001,
+   "crop": "maize",
+   "LAIg_JA": NaN,
+   "LAIg_max": 3.837,
+   "LAI_tot_max": 3.896
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2002,
+   "crop": "soy",
+   "LAIg_JA": 2.405722580645161,
+   "LAIg_max": 3.038,
+   "LAI_tot_max": 3.155
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2003,
+   "crop": "maize",
+   "LAIg_JA": 3.2557532258064517,
+   "LAIg_max": 4.273,
+   "LAI_tot_max": 4.28
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2004,
+   "crop": "soy",
+   "LAIg_JA": 2.7106370967741933,
+   "LAIg_max": 4.305,
+   "LAI_tot_max": 4.342
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2005,
+   "crop": "maize",
+   "LAIg_JA": 3.9613830645161285,
+   "LAIg_max": 4.32,
+   "LAI_tot_max": 4.7
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2006,
+   "crop": "soy",
+   "LAIg_JA": 3.2081397849462365,
+   "LAIg_max": 4.467,
+   "LAI_tot_max": 4.51
+  },
+  {
+   "site": "US-Ne3",
+   "Year": 2007,
+   "crop": "maize",
+   "LAIg_JA": 3.682855222734255,
+   "LAIg_max": 4.122,
+   "LAI_tot_max": 4.206
+  }
+ ],
+ "calib": {
+  "maize|lin": {
+   "coef_all": [
+    5.494350607450848,
+    3.8156915215596476
+   ],
+   "loyo_rmse": 0.5921670986426466,
+   "loyo_r2": 0.8837447772273808,
+   "rmse_LAI_gt3": 0.6655419272644473,
+   "n": 128,
+   "years": [
+    2001,
+    2003,
+    2005,
+    2007
+   ]
+  },
+  "maize|exp": {
+   "coef_all": [
+    3.164624631620557,
+    1.1536234412183461
+   ],
+   "loyo_rmse": 1.5192061777456296,
+   "loyo_r2": 0.2348310111766202,
+   "rmse_LAI_gt3": 1.8599631704977184,
+   "n": 128,
+   "years": [
+    2001,
+    2003,
+    2005,
+    2007
+   ]
+  },
+  "soy|lin": {
+   "coef_all": [
+    3.9962370818302664,
+    2.740810131911352
+   ],
+   "loyo_rmse": 0.468503630108998,
+   "loyo_r2": 0.9076625459229547,
+   "rmse_LAI_gt3": 0.4706829018688435,
+   "n": 134,
+   "years": [
+    2002,
+    2004,
+    2006
+   ]
+  },
+  "soy|exp": {
+   "coef_all": [
+    2.922941993966826,
+    0.6826604744655358
+   ],
+   "loyo_rmse": 0.9071948596362907,
+   "loyo_r2": 0.6537792148121206,
+   "rmse_LAI_gt3": 1.2071342949605073,
+   "n": 134,
+   "years": [
+    2002,
+    2004,
+    2006
+   ]
+  }
+ }
+}

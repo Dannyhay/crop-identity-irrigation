@@ -1,0 +1,20 @@
+variable,fluxnet_column,units,used_for,quality_mask
+latent heat flux,LE_F_MDS,W m-2,all surface contrasts; mixed-layer forcing,measured hours only (LE_F_MDS_QC == 0); gap-filled hours excluded
+sensible heat flux,H_F_MDS,W m-2,all surface contrasts; mixed-layer forcing,measured hours only (H_F_MDS_QC == 0)
+net radiation,NETRAD,W m-2,energy balance closure scenarios; available energy,non-missing
+incoming shortwave,SW_IN_F,W m-2,midday window (SW_IN > 50); demand regression covariate; clear-sky screen,SW_IN_F_QC reported
+air temperature,TA_F,deg C,heat classes (with ERA5); kinematic flux conversion,TA_F_QC reported
+vapour pressure deficit,VPD_F,hPa,demand response; network analysis,VPD_F_QC reported
+air pressure,PA_F,kPa,kinematic flux conversion,non-missing
+wind speed,WS_F,m s-1,aerodynamic resistance,non-missing
+friction velocity,USTAR,m s-1,aerodynamic resistance,non-missing
+soil water content,SWC_F_MDS_1..4,%,root-zone storage S (0-125 cm; probes at 10/25/50/100 cm; layer bounds at probe midpoints),SWC_F_MDS_#_QC reported
+soil temperature,TS_F_MDS_1..2,deg C,mixed-layer model inputs (not used in prescribed-flux runs),non-missing
+ERA5 air temperature,TA_ERA,deg C,hot-day classification (identical dates at paired fields),none (reanalysis)
+ERA5 vapour pressure deficit,VPD_ERA,hPa,demand-response specification check,none (reanalysis)
+ERA5 precipitation,P_ERA,mm,wet-day flag only (P_ERA > 2 mm on the day or previous day); no measured precipitation in this release,none (reanalysis)
+gross primary production (night-time partitioning),GPP_NT_VUT_REF,umol m-2 s-1,GPP contrasts; GPP per unit conductance,partitioned product; used as provided
+gross primary production (daytime partitioning),GPP_DT_VUT_REF,umol m-2 s-1,partitioning check,partitioned product; used as provided
+net ecosystem exchange,NEE_VUT_REF,umol m-2 s-1,carbon check; network analysis,measured hours only (NEE_VUT_REF_QC == 0)
+random flux uncertainty,LE_RANDUNC / H_RANDUNC,W m-2,random flux error members in the mixed-layer sensitivity,non-missing
+empty in this release,G_F_MDS; LE_CORR; H_CORR,-,not used (closure scenarios assume a ground heat fraction),-

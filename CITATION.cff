@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article and this archive."
+title: "Crop identity sets the surface and boundary-layer response to irrigation: code, derived data and results"
+version: 1.0.0
+date-released: 2026-10-11
+license: MIT
+repository-code: "https://github.com/Dannyhay/crop-identity-irrigation"
+authors:
+  - family-names: Hagan
+    given-names: Daniel F. T.
+    affiliation: "Hydro-Climate Extremes Lab (H-CEL), Ghent University"
+  - family-names: Miralles
+    given-names: Diego G.
+    affiliation: "Hydro-Climate Extremes Lab (H-CEL), Ghent University"
+keywords: [irrigation, eddy covariance, land-atmosphere interaction, boundary layer, maize, soybean, AmeriFlux, Mead Nebraska]
+preferred-citation:
+  type: article
+  title: "Crop identity sets the surface and boundary-layer response to irrigation"
+  authors:
+    - family-names: Hagan
+      given-names: Daniel F. T.
+    - family-names: Miralles
+      given-names: Diego G.
+  journal: "Agricultural and Forest Meteorology"
+  year: 2026
+  status: submitted

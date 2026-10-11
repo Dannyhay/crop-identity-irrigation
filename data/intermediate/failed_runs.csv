@@ -1,0 +1,2 @@
+date,reason
+2004-07-25,zero initial wind speed; ZeroDivisionError in the upstream wind-tendency decomposition; all configurations

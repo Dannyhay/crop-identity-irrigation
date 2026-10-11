@@ -1,0 +1,17 @@
+{
+  "title": "Crop identity sets the surface and boundary-layer response to irrigation: code, derived data and results",
+  "upload_type": "software",
+  "description": "Analysis code, derived data and result files for Hagan and Miralles, 'Crop identity sets the surface and boundary-layer response to irrigation' (submitted to Agricultural and Forest Meteorology). The package contains the site-year crop manifest with sources, the variable dictionary and quality masks, all analysis code and the CLASS mixed-layer driver with every configuration, the saved result files, and the scripts that generate every table and figure from them. Input data (AmeriFlux FLUXNET-1F, ORNL DAAC, MODIS, IGRA) are not redistributed; download instructions are in data/README.md.",
+  "creators": [
+    {"name": "Hagan, Daniel F. T.", "affiliation": "Ghent University"},
+    {"name": "Miralles, Diego G.", "affiliation": "Ghent University"}
+  ],
+  "license": "MIT",
+  "keywords": ["irrigation", "eddy covariance", "land-atmosphere interaction", "boundary layer", "maize", "soybean", "AmeriFlux"],
+  "related_identifiers": [
+    {"identifier": "10.17190/AMF/1871140", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.17190/AMF/2574638", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.17190/AMF/3028954", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.3334/ORNLDAAC/1217", "relation": "references", "scheme": "doi"}
+  ]
+}
